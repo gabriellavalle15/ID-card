@@ -1,0 +1,32 @@
+body{
+  background-color:#46AAC0;
+  margin-left:150px;
+}
+
+img {
+
+width: 90px;
+
+height: 90px;
+
+float: left;
+
+}
+
+#idCard {
+
+border: 5px solid black;
+
+height: 14em;
+
+width: 25em;
+
+background-color:#EFC3CA;
+
+font-family:'Verdana';
+
+}
+
+#p{
+  float:center;
+}
